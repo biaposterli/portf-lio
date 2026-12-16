@@ -4,6 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bia Posterli · Portfólio</title>
+<meta name="description" content="Bia Posterli, bióloga e pesquisadora, cria sites, sistemas e materiais didáticos para pequenos negócios, laboratórios e escolas. Veja os trabalhos, teste sistemas de exemplo e peça um orçamento sem compromisso.">
+<meta name="author" content="Bianca Posterli Firmino">
+<meta name="theme-color" content="#5E6A50">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Bia Posterli · Ciência que vira ferramenta">
+<meta property="og:description" content="Sites, sistemas e materiais didáticos para pequenos negócios, laboratórios e escolas. Teste antes de aprovar.">
+<meta property="og:image" content="img/bio.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='44' fill='%235E6A50'/%3E%3Cg transform='translate(14 10) scale(.86)'%3E%3Cpath fill-rule='evenodd' fill='%23EDE3CF' d='M46 24 C53 17 68 15 76 21 C80 40 76 70 78 92 C88 80 108 74 126 78 C152 84 166 108 160 134 C154 162 128 177 100 172 C80 169 64 165 52 172 C44 176 40 168 42 156 C46 120 40 80 42 50 C42 38 42 30 46 24 Z M86 117 C93 104 112 101 124 110 C134 120 131 140 118 146 C104 152 88 146 84 134 C82 128 83 122 86 117 Z'/%3E%3Ccircle cx='177' cy='166' r='10' fill='%23D9A25F'/%3E%3C/g%3E%3C/svg%3E">
 <meta name="claude:search" content="Portfólio pessoal de uma bióloga que cria sites, sistemas e materiais didáticos. Mostra prévias de sites já produzidos com filtros por área, uma janela ampliada com a página inteira de cada projeto, serviços em lista que abre e um formulário de contato. Visual em verde-sálvia, creme e terracota, com formas orgânicas recortadas que flutuam.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,7 +24,11 @@
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Figtree',system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:'Quicksand',sans-serif;font-weight:700;line-height:1.05;margin:0;letter-spacing:-.01em}
+h1,h2,h3{font-family:'Quicksand',sans-serif;font-weight:700;line-height:1.05;margin:0;letter-spacing:-.02em;text-wrap:balance}
+p{text-wrap:pretty}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font:600 13px 'Figtree',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--arg);margin:0 0 14px}
+.eyebrow::before{content:"";width:22px;height:2px;border-radius:2px;background:currentColor}
+.sim .eyebrow,.ct .eyebrow,.hero .eyebrow{color:#F4EDE0}.hero p.eyebrow,.ct p.eyebrow,.sim p.eyebrow,.about p.eyebrow{font-size:13px;margin:0 0 16px;max-width:none}.sim .eyebrow::before,.ct .eyebrow::before,.hero .eyebrow::before{background:var(--ocr)}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--ocr);outline-offset:3px;border-radius:8px}
 .wrap{max-width:1240px;margin:0 auto;padding:0 24px}
@@ -59,20 +73,26 @@ a{color:inherit}
 .cell{opacity:0;animation:pop 1s cubic-bezier(.2,.9,.3,1.3) forwards}
 @keyframes up{to{opacity:1;transform:none}}
 @keyframes pop{from{opacity:0;scale:.6}to{opacity:1;scale:1}}
-@media(max-width:760px){.art{left:25%;opacity:.38}}
+.proof{display:flex;flex-wrap:wrap;gap:18px 44px;margin:44px 0 0;padding:26px 0 0;border-top:1px solid rgba(237,227,207,.22);max-width:640px}
+.proof div{display:grid;gap:2px}.proof dt{font:700 38px/1 Quicksand,sans-serif;color:var(--cre)}.proof dd{margin:0;font-size:14px;color:#F4EDE0;max-width:12em}
+.trust{color:#F7F1E6}
+@media(max-width:760px){.hero{padding-top:196px}.art{left:0;right:0;top:86px;bottom:auto;height:100px;opacity:1}.c1,.c2,.c4{display:none}.c0{left:auto!important;right:6%;top:0!important;width:96px!important}.c3{left:auto!important;right:36%;top:46%!important;width:36px!important}.proof{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.proof dt{font-size:30px}.proof dd{font-size:13px}}
 </style>
 <header class="top" id="top"><div class="wrap">
 <a class="brand" href="#inicio" aria-label="bia posterli, início"><svg width="44" height="44" viewBox="0 0 200 200" aria-hidden="true"><path fill-rule="evenodd" d="M46 24 C53 17 68 15 76 21 C80 40 76 70 78 92 C88 80 108 74 126 78 C152 84 166 108 160 134 C154 162 128 177 100 172 C80 169 64 165 52 172 C44 176 40 168 42 156 C46 120 40 80 42 50 C42 38 42 30 46 24 Z M86 117 C93 104 112 101 124 110 C134 120 131 140 118 146 C104 152 88 146 84 134 C82 128 83 122 86 117 Z" fill="#EDE3CF"/><path d="M100 118 C106 114 115 116 117 123 C119 131 113 137 106 136 C99 135 95 130 96 124 C96 121 98 119 100 118 Z" fill="#EDE3CF"/><path d="M172 158 C178 155 186 158 187 165 C188 172 182 177 176 176 C169 175 166 170 167 165 C168 161 169 160 172 158 Z" fill="#EDE3CF"/></svg><span>bia posterli</span></a>
 <nav aria-label="Principal"><a href="#trabalhos">Trabalhos</a><a href="#experimente">Experimente</a><a href="#simule">Simular projeto</a><a href="#servicos">Serviços</a><a href="#sobre">Sobre</a><a class="cta" href="#contato">Contato</a></nav>
 </div></header>
 
+<main id="conteudo">
 <section class="hero" id="inicio">
 <div class="art" id="art" aria-hidden="true"><div class="cell c0" data-d="0.06" style="left:14%;top:8%;width:44%"><div class="fl"><svg width="100%" height="100%" viewBox="0 0 200 200" aria-hidden="true"><defs><filter id="hc1" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="2" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="4" xChannelSelector="R" yChannelSelector="G"/></filter></defs><g filter="url(#hc1)"><path d="M100 14 C150 12 188 50 184 104 C180 156 140 190 94 186 C46 182 14 146 16 98 C18 52 52 16 100 14 Z" fill="#B5683F"/><path d="M112 66 C132 62 148 76 146 96 C144 116 126 126 108 122 C90 118 82 102 86 86 C89 74 99 68 112 66 Z" fill="#8A4A2C"/><circle cx="62" cy="70" r="9" fill="#EDE3CF"/><circle cx="74" cy="140" r="6" fill="#EDE3CF"/><circle cx="140" cy="150" r="4.5" fill="#EDE3CF"/><circle cx="48" cy="112" r="4" fill="#EDE3CF"/></g></svg></div></div><div class="cell c1" data-d="0.12" style="left:62%;top:0%;width:20%"><div class="fl"><svg width="100%" height="100%" viewBox="0 0 200 200" aria-hidden="true"><defs><filter id="hc2" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="5" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="4" xChannelSelector="R" yChannelSelector="G"/></filter></defs><g filter="url(#hc2)"><path d="M100 14 C150 12 188 50 184 104 C180 156 140 190 94 186 C46 182 14 146 16 98 C18 52 52 16 100 14 Z" fill="#D9A25F"/><path d="M112 66 C132 62 148 76 146 96 C144 116 126 126 108 122 C90 118 82 102 86 86 C89 74 99 68 112 66 Z" fill="#B07A3A"/><circle cx="62" cy="70" r="9" fill="#EDE3CF"/><circle cx="74" cy="140" r="6" fill="#EDE3CF"/><circle cx="140" cy="150" r="4.5" fill="#EDE3CF"/><circle cx="48" cy="112" r="4" fill="#EDE3CF"/></g></svg></div></div><div class="cell c2" data-d="0.1" style="left:2%;top:60%;width:17%"><div class="fl"><svg width="100%" height="100%" viewBox="0 0 200 200" aria-hidden="true"><defs><filter id="hc3" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="3" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="4" xChannelSelector="R" yChannelSelector="G"/></filter></defs><g filter="url(#hc3)"><path d="M100 14 C150 12 188 50 184 104 C180 156 140 190 94 186 C46 182 14 146 16 98 C18 52 52 16 100 14 Z" fill="#8C9677"/><path d="M112 66 C132 62 148 76 146 96 C144 116 126 126 108 122 C90 118 82 102 86 86 C89 74 99 68 112 66 Z" fill="#6E785C"/><circle cx="62" cy="70" r="9" fill="#EDE3CF"/><circle cx="74" cy="140" r="6" fill="#EDE3CF"/><circle cx="140" cy="150" r="4.5" fill="#EDE3CF"/><circle cx="48" cy="112" r="4" fill="#EDE3CF"/></g></svg></div></div><div class="cell c3" data-d="0.16" style="left:66%;top:50%;width:12%"><div class="fl"><svg width="100%" height="100%" viewBox="0 0 200 200" aria-hidden="true"><defs><filter id="hc4" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="6" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="4" xChannelSelector="R" yChannelSelector="G"/></filter></defs><g filter="url(#hc4)"><path d="M100 14 C150 12 188 50 184 104 C180 156 140 190 94 186 C46 182 14 146 16 98 C18 52 52 16 100 14 Z" fill="#EDE3CF"/><path d="M112 66 C132 62 148 76 146 96 C144 116 126 126 108 122 C90 118 82 102 86 86 C89 74 99 68 112 66 Z" fill="#8C9677"/><circle cx="62" cy="70" r="9" fill="#5E6A50"/><circle cx="74" cy="140" r="6" fill="#5E6A50"/><circle cx="140" cy="150" r="4.5" fill="#5E6A50"/><circle cx="48" cy="112" r="4" fill="#5E6A50"/></g></svg></div></div><div class="cell c4" data-d="0.2" style="left:44%;top:72%;width:8%"><div class="fl"><svg width="100%" height="100%" viewBox="0 0 200 200" aria-hidden="true"><defs><filter id="hc5" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="1" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="4" xChannelSelector="R" yChannelSelector="G"/></filter></defs><g filter="url(#hc5)"><path d="M100 14 C150 12 188 50 184 104 C180 156 140 190 94 186 C46 182 14 146 16 98 C18 52 52 16 100 14 Z" fill="#D9A25F"/><path d="M112 66 C132 62 148 76 146 96 C144 116 126 126 108 122 C90 118 82 102 86 86 C89 74 99 68 112 66 Z" fill="#B5683F"/><circle cx="62" cy="70" r="9" fill="#EDE3CF"/><circle cx="74" cy="140" r="6" fill="#EDE3CF"/><circle cx="140" cy="150" r="4.5" fill="#EDE3CF"/><circle cx="48" cy="112" r="4" fill="#EDE3CF"/></g></svg></div></div></div>
 <div class="wrap">
+<p class="eyebrow in">Bióloga · sites, sistemas e materiais didáticos</p>
 <h1 class="in">Ciência que vira ferramenta.</h1>
 <p class="in" style="animation-delay:.15s">Sou a Bia, bióloga e pesquisadora. Crio sites, sistemas e materiais didáticos para pequenos negócios, laboratórios e escolas.</p>
 <div class="acts in" style="animation-delay:.3s"><a class="btn b1" href="#contato">Pedir orçamento</a><a class="btn b2" href="#simule">Simular meu projeto</a></div>
 <ul class="trust in" style="animation-delay:.45s"><li>Você testa antes de aprovar</li><li>Funciona no celular</li><li>Ensino a usar</li><li>Orçamento sem compromisso</li></ul>
+<dl class="proof in" style="animation-delay:.6s"><div><dt>11</dt><dd>projetos no portfólio</dd></div><div><dt>2</dt><dd>programas registrados no INPI</dd></div><div><dt>6</dt><dd>sistemas para testar aqui</dd></div></dl>
 </div>
 </section>
 
@@ -94,6 +114,7 @@ a{color:inherit}
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:34px}
 .chip{min-height:44px;padding:0 20px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--ink);font:600 15px 'Figtree',sans-serif;cursor:pointer;position:relative;overflow:hidden;isolation:isolate;transition:background .2s,color .2s,border-color .2s,transform .15s}
 .chip:active{transform:scale(.95)}
+.chip small{font-weight:500;margin-left:4px;color:var(--soft)}.chip[aria-pressed=true] small{color:#F4EDE0}
 .chip[aria-pressed=true]{background:var(--sal);border-color:var(--sal);color:var(--cre)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:28px}
 .card{animation:up .5s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i)*45ms)}
@@ -114,11 +135,11 @@ a{color:inherit}
 .hi{margin:6px 4px 0;font-size:15px;color:var(--soft);display:flex;gap:8px;align-items:baseline}.hi::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--arg);transform:translateY(-1px)}
 </style>
 <section class="sec" id="trabalhos"><div class="wrap">
-<div class="head"><h2>Trabalhos</h2><p>Sites e sistemas que já fiz. Clique em um projeto para ver a prévia completa.</p></div>
+<div class="head"><div><p class="eyebrow">Portfólio</p><h2>Trabalhos</h2></div><p>Sites e sistemas que já fiz. Clique em um projeto para ver a prévia completa.</p></div>
 <div class="chips" role="group" aria-label="Filtrar trabalhos">
-<button class="chip" data-f="todos" aria-pressed="true">Todos</button><button class="chip" data-f="educacao" aria-pressed="false">Educação</button><button class="chip" data-f="ciencia" aria-pressed="false">Ciência</button><button class="chip" data-f="negocios" aria-pressed="false">Negócios</button><button class="chip" data-f="apps" aria-pressed="false">Apps e ferramentas</button>
+<button class="chip" data-f="todos" aria-pressed="true">Todos <small>11</small></button><button class="chip" data-f="educacao" aria-pressed="false">Educação <small>2</small></button><button class="chip" data-f="ciencia" aria-pressed="false">Ciência <small>4</small></button><button class="chip" data-f="negocios" aria-pressed="false">Negócios <small>3</small></button><button class="chip" data-f="apps" aria-pressed="false">Apps e ferramentas <small>2</small></button>
 </div>
-<div class="grid" id="grid"><article class="card" data-c="educacao" style="--i:0"><button class="open" data-i="0" aria-label="Ver detalhes de Enteroparasitos em Foco"><div class="frame"><div class="bar"><i></i><i></i><i></i></div><div class="shot"><img src="img/entero.jpg" alt="Prévia de Enteroparasitos em Foco" loading="lazy"></div></div><div class="meta"><h3>Enteroparasitos em Foco</h3><span>Educação</span></div><p class="hi">Microscópio virtual com lâminas em escala real</p></button></article><article class="card" data-c="educacao" style="--i:1"><button class="open" data-i="1" aria-label="Ver detalhes de Biologia em Investigação"><div class="frame"><div class="bar"><i></i><i></i><i></i></div><div class="shot"><img src="img/bio.jpg" alt="Prévia de Biologia em Investigação" loading="lazy"></div></div><div class="meta"><h3>Biologia em Investigação</h3><span>Educação</span></div><p class="hi">8 módulos, 95 aulas e 70 fichas com correção</p></button></article><article class="card" data-c="ciencia" style="--i:2"><button class="open" data-i="2" aria-label="Ver detalhes de Rebrapi"><div class="frame"><div class="bar"><i></i><i></i><i></i></div><div class="shot"><img src="img/rebrapi.jpg" alt="Prévia de Rebrapi" loading="lazy"></div></div><div class="meta"><h3>Rebrapi</h3><span>Ciência</span></div><p class="hi">Conteúdo para cada público: famílias, professores e saúde</p></button></article><article class="card" data-c="ciencia" style="--i:3"><button class="open" data-i="3" aria-label="Ver detalhes de LaPaHV"><div class="frame"><div class="bar"><i></i><i></i><i></i></div><div class="shot"><img src="img/lapahv.jpg" alt="Prévia de LaPaHV" loading="lazy"></div></div><div class="meta"><h3>LaPaHV</h3><span>Ciência</span></div><p class="hi">Pesquisa e extensão explicadas para todo mundo</p></button></article><article class="card" data-c="ciencia" style="--i:4"><button class="open" data-i="4" aria-label="Ver detalhes de Zonas de risco de parasitoses"><div class="frame"><div class="bar"><i></i><i></i><i></i></div><div class="shot"><img src="img/zonas.jpg" alt="Prévia de Zonas de risco de parasitoses" loading="lazy"></div></div><div class="meta"><h3>Zonas de risco de parasitoses</h3><span>Ciência</span></div><p class="hi">Todos os 5.564 municípios do Brasil</p></button></article><article class="card" data-c="ciencia" style="--i:5"><button class="open" data-i="5" aria-label="Ver detalhes de Pirajá"><div class="frame"><div class="bar"><i></i><i></i><i></i></div><div class="shot"><img src="img/piraja.jpg" alt="Prévia de Pirajá" loading="lazy"></div></div><div class="meta"><h3>Pirajá</h3><span>Ciência</span></div><p class="hi">A planilha é lida no aparelho e não sai dele</p></button></article><article class="card" data-c="apps" style="--i:6"><button class="open" data-i="6" aria-label="Ver detalhes de Imuno"><div class="frame"><div class="bar"><i></i><i></i><i></i></div><div class="shot"><img src="img/imuno.jpg" alt="Prévia de Imuno" loading="lazy"></div></div><div class="meta"><h3>Imuno</h3><span>Apps e ferramentas</span></div><p class="hi">Plano de estudo dividido em módulos</p></button></article><article class="card" data-c="apps" style="--i:7"><button class="open" data-i="7" aria-label="Ver detalhes de Minha Vida"><div class="frame"><div class="bar"><i></i><i></i><i></i></div><div class="shot"><img src="img/minhavida.jpg" alt="Prévia de Minha Vida" loading="lazy"></div></div><div class="meta"><h3>Minha Vida</h3><span>Apps e ferramentas</span></div><p class="hi">Sem mensalidade</p></button></article><article class="card" data-c="negocios" style="--i:8"><button class="open" data-i="8" aria-label="Ver detalhes de Caixa da Lanchonete"><div class="frame"><div class="bar"><i></i><i></i><i></i></div><div class="shot"><img src="img/lanchonete.jpg" alt="Prévia de Caixa da Lanchonete" loading="lazy"></div></div><div class="meta"><h3>Caixa da Lanchonete</h3><span>Negócios</span></div><p class="hi">Toque no lanche quando vender e o caixa soma sozinho</p></button></article><article class="card" data-c="negocios" style="--i:9"><button class="open" data-i="9" aria-label="Ver detalhes de Meriná"><div class="frame"><div class="bar"><i></i><i></i><i></i></div><div class="shot"><img src="img/merina.jpg" alt="Prévia de Meriná" loading="lazy"></div></div><div class="meta"><h3>Meriná</h3><span>Negócios</span></div><p class="hi">Cada peça ganha nome e história</p></button></article><article class="card" data-c="negocios" style="--i:10"><button class="open" data-i="10" aria-label="Ver detalhes de Loja Marfir"><div class="frame"><div class="bar"><i></i><i></i><i></i></div><div class="shot"><img src="img/marfir.jpg" alt="Prévia de Loja Marfir" loading="lazy"></div></div><div class="meta"><h3>Loja Marfir</h3><span>Negócios</span></div><p class="hi">Catálogo com sacola de compras</p></button></article></div>
+<div class="grid" id="grid"><article class="card" data-c="educacao" style="--i:0"><button class="open" data-i="0"><div class="frame"><div class="bar"><i></i><i></i><i></i></div><div class="shot"><img src="img/entero.jpg" alt="Prévia de Enteroparasitos em Foco" width="960" height="600" loading="lazy" decoding="async"></div></div><div class="meta"><h3>Enteroparasitos em Foco</h3><span>Educação</span></div><p class="hi">Microscópio virtual com lâminas em escala real</p></button></article><article class="card" data-c="educacao" style="--i:1"><button class="open" data-i="1"><div class="frame"><div class="bar"><i></i><i></i><i></i></div><div class="shot"><img src="img/bio.jpg" alt="Prévia de Biologia em Investigação" width="960" height="600" loading="lazy" decoding="async"></div></div><div class="meta"><h3>Biologia em Investigação</h3><span>Educação</span></div><p class="hi">8 módulos, 95 aulas e 70 fichas com correção</p></button></article><article class="card" data-c="ciencia" style="--i:2"><button class="open" data-i="2"><div class="frame"><div class="bar"><i></i><i></i><i></i></div><div class="shot"><img src="img/rebrapi.jpg" alt="Prévia de Rebrapi" width="960" height="600" loading="lazy" decoding="async"></div></div><div class="meta"><h3>Rebrapi</h3><span>Ciência</span></div><p class="hi">Conteúdo para cada público: famílias, professores e saúde</p></button></article><article class="card" data-c="ciencia" style="--i:3"><button class="open" data-i="3"><div class="frame"><div class="bar"><i></i><i></i><i></i></div><div class="shot"><img src="img/lapahv.jpg" alt="Prévia de LaPaHV" width="960" height="600" loading="lazy" decoding="async"></div></div><div class="meta"><h3>LaPaHV</h3><span>Ciência</span></div><p class="hi">Pesquisa e extensão explicadas para todo mundo</p></button></article><article class="card" data-c="ciencia" style="--i:4"><button class="open" data-i="4"><div class="frame"><div class="bar"><i></i><i></i><i></i></div><div class="shot"><img src="img/zonas.jpg" alt="Prévia de Zonas de risco de parasitoses" width="960" height="600" loading="lazy" decoding="async"></div></div><div class="meta"><h3>Zonas de risco de parasitoses</h3><span>Ciência</span></div><p class="hi">Todos os 5.564 municípios do Brasil</p></button></article><article class="card" data-c="ciencia" style="--i:5"><button class="open" data-i="5"><div class="frame"><div class="bar"><i></i><i></i><i></i></div><div class="shot"><img src="img/piraja.jpg" alt="Prévia de Pirajá" width="960" height="600" loading="lazy" decoding="async"></div></div><div class="meta"><h3>Pirajá</h3><span>Ciência</span></div><p class="hi">A planilha é lida no aparelho e não sai dele</p></button></article><article class="card" data-c="apps" style="--i:6"><button class="open" data-i="6"><div class="frame"><div class="bar"><i></i><i></i><i></i></div><div class="shot"><img src="img/imuno.jpg" alt="Prévia de Imuno" width="960" height="600" loading="lazy" decoding="async"></div></div><div class="meta"><h3>Imuno</h3><span>Apps e ferramentas</span></div><p class="hi">Plano de estudo dividido em módulos</p></button></article><article class="card" data-c="apps" style="--i:7"><button class="open" data-i="7"><div class="frame"><div class="bar"><i></i><i></i><i></i></div><div class="shot"><img src="img/minhavida.jpg" alt="Prévia de Minha Vida" width="960" height="600" loading="lazy" decoding="async"></div></div><div class="meta"><h3>Minha Vida</h3><span>Apps e ferramentas</span></div><p class="hi">Sem mensalidade</p></button></article><article class="card" data-c="negocios" style="--i:8"><button class="open" data-i="8"><div class="frame"><div class="bar"><i></i><i></i><i></i></div><div class="shot"><img src="img/lanchonete.jpg" alt="Prévia de Caixa da Lanchonete" width="960" height="600" loading="lazy" decoding="async"></div></div><div class="meta"><h3>Caixa da Lanchonete</h3><span>Negócios</span></div><p class="hi">Toque no lanche quando vender e o caixa soma sozinho</p></button></article><article class="card" data-c="negocios" style="--i:9"><button class="open" data-i="9"><div class="frame"><div class="bar"><i></i><i></i><i></i></div><div class="shot"><img src="img/merina.jpg" alt="Prévia de Meriná" width="960" height="600" loading="lazy" decoding="async"></div></div><div class="meta"><h3>Meriná</h3><span>Negócios</span></div><p class="hi">Cada peça ganha nome e história</p></button></article><article class="card" data-c="negocios" style="--i:10"><button class="open" data-i="10"><div class="frame"><div class="bar"><i></i><i></i><i></i></div><div class="shot"><img src="img/marfir.jpg" alt="Prévia de Loja Marfir" width="960" height="600" loading="lazy" decoding="async"></div></div><div class="meta"><h3>Loja Marfir</h3><span>Negócios</span></div><p class="hi">Catálogo com sacola de compras</p></button></article></div>
 </div></section>
 
 <style>
@@ -175,7 +196,7 @@ dialog.fade{transition:opacity .2s}
 .xb:focus-visible{outline:3px solid var(--ocr);outline-offset:2px}
 .xb[aria-pressed=true]{background:var(--sal);color:var(--cre);border-color:var(--sal)}
 .xb.p{background:var(--ocr);border-color:var(--ocr);color:var(--mar)}
-.xb.s{min-height:36px;padding:0 12px;font-size:14px}
+.xb.s{min-height:44px;min-width:44px;padding:0 14px;font-size:14px}
 .xb:disabled{opacity:.45;cursor:default;transform:none}
 .xst input,.xst select{font:15px 'Figtree',sans-serif;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:9px 12px;min-height:44px;width:100%}
 .xst label{display:grid;gap:6px;font-weight:600;font-size:14px}
@@ -344,7 +365,7 @@ dialog.fade{transition:opacity .2s}
 .xfrm{display:grid;gap:10px;padding:14px;border-radius:12px;border:1.5px dashed var(--salc);background:var(--card)}
 </style>
 <section class="sec exp" id="experimente"><div class="wrap">
-<div class="head"><h2>Experimente</h2><p>Sistemas de exemplo para você usar como se fossem seus. São versões curtas do que eu já fiz, com dados fictícios.</p></div>
+<div class="head"><div><p class="eyebrow">Teste por conta própria</p><h2>Experimente</h2></div><p>Sistemas de exemplo para você usar como se fossem seus. São versões curtas do que eu já fiz, com dados fictícios.</p></div>
 <div class="xg">
 <div class="xtabs" role="tablist" aria-label="Sistemas de exemplo" id="xtabs"></div>
 <div><div class="xwin"><div class="bar"><i></i><i></i><i></i><span class="xurl" id="xurl"></span></div><div class="xst" role="tabpanel" id="xst" tabindex="-1"></div></div>
@@ -695,13 +716,13 @@ startIO.observe(document.getElementById('experimente'));
 .opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:10px}
 .opt{position:relative}
 .opt input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
-.opt span{position:relative;display:flex;flex-direction:column;gap:2px;min-height:56px;justify-content:center;padding:12px 48px 12px 16px;border-radius:16px;background:rgba(237,227,207,.1);border:1.5px solid rgba(237,227,207,.28);font-weight:600;transition:background .2s,border-color .2s,transform .35s cubic-bezier(.34,1.56,.64,1)}
+.opt span{position:relative;display:flex;flex-direction:column;gap:2px;min-height:56px;justify-content:center;padding:12px 48px 12px 16px;border-radius:16px;background:rgba(42,34,29,.16);border:1.5px solid rgba(237,227,207,.3);font-weight:600;transition:background .2s,border-color .2s,transform .35s cubic-bezier(.34,1.56,.64,1)}
 .opt span::after{content:"";position:absolute;right:16px;top:50%;width:20px;height:20px;margin-top:-10px;border-radius:50%;border:1.5px solid rgba(237,227,207,.55);background:transparent no-repeat center/12px;transition:transform .35s cubic-bezier(.34,1.56,.64,1),background-color .15s,border-color .15s}
 .opt input[type=checkbox]+span::after{border-radius:6px}
 .opt input:active+span{transform:scale(.97);transition-duration:.08s}
 .opt input:checked+span::after{background-color:var(--arg);border-color:var(--arg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2 6.3l2.6 2.5L10 3.2' fill='none' stroke='%23F6EFE2' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");animation:ck .4s cubic-bezier(.34,1.56,.64,1)}
 @keyframes ck{from{transform:scale(.3)}}
-.opt span em{font-style:normal;font-weight:400;font-size:14px;color:#E6DECD}
+.opt span em{font-style:normal;font-weight:400;font-size:14px;color:#F4EDE0}
 .opt input:checked+span{background:var(--cre);color:var(--mar);border-color:var(--cre);transform:translateY(-2px)}
 .opt input:checked+span em{color:#5E5044}
 .opt input:focus-visible+span{outline:3px solid var(--ocr);outline-offset:2px}
@@ -722,7 +743,7 @@ startIO.observe(document.getElementById('experimente'));
 .rel button{position:relative;overflow:hidden;isolation:isolate;transition:transform .15s}.rel button:active{transform:scale(.95)}
 </style>
 <section class="sec sim" id="simule"><div class="wrap">
-<div class="head"><h2>Simule o seu projeto</h2><p>Marque o que você precisa e veja, na hora, como eu posso ajudar. Leva um minuto e não tem compromisso.</p></div>
+<div class="head"><div><p class="eyebrow">Em um minuto</p><h2>Simule o seu projeto</h2></div><p>Marque o que você precisa e veja, na hora, como eu posso ajudar. Leva um minuto e não tem compromisso.</p></div>
 <div class="sgrid">
 <form id="sf" onsubmit="return false">
 <fieldset class="q"><legend>Para quem é o projeto?</legend><div class="opts" id="o1"></div></fieldset>
@@ -737,7 +758,7 @@ startIO.observe(document.getElementById('experimente'));
 .svc{background:var(--band)}
 .acc{border-top:1.5px solid var(--line)}
 .it{border-bottom:1.5px solid var(--line)}
-.it>button{all:unset;cursor:pointer;display:grid;grid-template-columns:72px minmax(0,1fr) auto 44px;align-items:center;gap:20px;width:100%;padding:22px 0;box-sizing:border-box}
+.it>button{all:unset;cursor:pointer;display:grid;grid-template-columns:72px minmax(0,1fr) 44px;align-items:center;gap:20px;width:100%;padding:22px 0;box-sizing:border-box}
 .it .ic{width:72px;height:72px;border-radius:50%;background:var(--card);display:grid;place-items:center;padding:12px;transition:transform .4s}
 .it h3{font-size:clamp(22px,2.6vw,30px)}
 .it .pr{font-weight:600;color:var(--arg)}
@@ -761,7 +782,7 @@ startIO.observe(document.getElementById('experimente'));
 .st p{margin:0;color:var(--soft)}
 </style>
 <section class="sec svc" id="servicos"><div class="wrap">
-<div class="head"><h2>O que eu faço</h2><p>Toque em um serviço para ver o que entra nele.</p></div>
+<div class="head"><div><p class="eyebrow">Serviços</p><h2>O que eu faço</h2></div><p>Toque em um serviço para ver o que entra nele. Os valores são sob consulta: você recebe o orçamento por escrito antes de decidir.</p></div>
 <div class="acc" id="acc"></div>
 <div class="steps" id="steps">
 <div class="st" style="--d:0"><b>1</b><h3>Conversa</h3><p>Entendo o seu negócio ou projeto e o que ele precisa resolver.</p></div>
@@ -781,7 +802,7 @@ startIO.observe(document.getElementById('experimente'));
 .faq details[open] p{animation:up .4s both}
 </style>
 <section class="sec faq" id="duvidas"><div class="wrap">
-<div class="head"><h2>Dúvidas comuns</h2></div>
+<div class="head"><div><p class="eyebrow">Perguntas frequentes</p><h2>Dúvidas comuns</h2></div></div>
 <details open><summary>Preciso entender de tecnologia?</summary><p>Não. Você me conta o que precisa com as suas palavras e eu cuido da parte técnica. No final, eu ensino a usar.</p></details>
 <details><summary>Vou conseguir mudar textos e fotos depois?</summary><p>Sim. Sempre que dá, o conteúdo fica numa planilha ou num painel simples, para você atualizar sem depender de mim. O site da Rebrapi funciona assim.</p></details>
 <details><summary>E se eu não gostar do resultado?</summary><p>Antes de tudo ficar pronto, você vê e testa uma primeira versão. Os ajustes acontecem nessa etapa, antes da entrega.</p></details>
@@ -808,6 +829,7 @@ startIO.observe(document.getElementById('experimente'));
 <section class="sec about" id="sobre"><div class="wrap">
 <div class="stage" aria-hidden="true"><div class="m"><svg viewBox="0 0 160 160" width="100%" height="100%" aria-hidden="true"><defs><filter id="corte1" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="2" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="2.8" xChannelSelector="R" yChannelSelector="G"/></filter></defs><g filter="url(#corte1)"><rect x="28" y="130" width="104" height="14" rx="7" fill="#3A2E28"/><path d="M106 132 C106 116 106 104 108 92 C112 70 108 56 94 50" fill="none" stroke="#46503B" stroke-width="13" stroke-linecap="round"/><rect x="38" y="100" width="72" height="9" rx="4.5" fill="#B5683F"/><rect x="55" y="95" width="34" height="5" rx="2" fill="#EDE3CF"/><rect x="64" y="109" width="14" height="6" rx="2" fill="#3A2E28"/><circle cx="71" cy="121" r="6" fill="#D9A25F"/><g transform="rotate(23 85 51)"><rect x="78" y="73" width="14" height="14" rx="3" fill="#3A2E28"/><rect x="74" y="23" width="22" height="56" rx="7" fill="#D9A25F"/><rect x="77" y="10" width="16" height="15" rx="4" fill="#3A2E28"/><rect x="78" y="30" width="5" height="38" rx="2.5" fill="#EDE3CF" opacity=".55"/></g><circle cx="96" cy="54" r="9" fill="#8C9677"/><circle cx="96" cy="54" r="3.5" fill="#EDE3CF"/></g></svg></div><div class="s1"><svg viewBox="0 0 160 160" width="100%" height="100%" aria-hidden="true"><defs><filter id="corte2" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="3" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="2.8" xChannelSelector="R" yChannelSelector="G"/></filter></defs><g filter="url(#corte2)"><path d="M80 52 C64 40 40 36 20 42 V122 C40 116 64 118 80 130 C96 118 120 116 140 122 V42 C120 36 96 40 80 52 Z" fill="#3A2E28"/><path d="M80 50 C64 38 42 34 26 38 V114 C44 110 64 113 80 124 Z" fill="#EDE3CF"/><path d="M80 50 C96 38 118 34 134 38 V114 C116 110 96 113 80 124 Z" fill="#F7F1E6"/><rect x="118" y="36" width="9" height="30" fill="#B5683F"/><path d="M118 66 L122.5 60 L127 66 Z" fill="#F7F1E6"/><path d="M36 52 C48 49 60 52 70 58" fill="none" stroke="#D3C4AE" stroke-width="3" stroke-linecap="round"/><path d="M36 64 C48 61 60 64 70 70" fill="none" stroke="#D3C4AE" stroke-width="3" stroke-linecap="round"/><path d="M36 76 C48 73 60 76 70 82" fill="none" stroke="#D3C4AE" stroke-width="3" stroke-linecap="round"/><path d="M36 88 C48 85 60 88 70 94" fill="none" stroke="#D3C4AE" stroke-width="3" stroke-linecap="round"/><path d="M90 104 C88 84 98 66 118 62 C122 84 110 100 90 104 Z" fill="#8C9677"/><path d="M92 102 C98 88 106 76 114 68" fill="none" stroke="#46503B" stroke-width="2.5" stroke-linecap="round"/></g></svg></div><div class="s2"><svg viewBox="0 0 160 160" width="100%" height="100%" aria-hidden="true"><defs><filter id="corte3" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="4" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="2.8" xChannelSelector="R" yChannelSelector="G"/></filter></defs><g filter="url(#corte3)"><ellipse cx="80" cy="88" rx="64" ry="54" fill="#D3C4AE"/><ellipse cx="80" cy="80" rx="64" ry="54" fill="#EDE3CF"/><ellipse cx="80" cy="80" rx="56" ry="46" fill="#E8C79A"/><circle cx="58" cy="64" r="11" fill="#B5683F"/><circle cx="54.7" cy="60.7" r="3.3" fill="#EDE3CF" opacity=".7"/><circle cx="98" cy="60" r="7" fill="#8C9677"/><circle cx="95.9" cy="57.9" r="2.1" fill="#EDE3CF" opacity=".7"/><circle cx="102" cy="94" r="13" fill="#8A4A2C"/><circle cx="98.1" cy="90.1" r="3.9" fill="#EDE3CF" opacity=".7"/><circle cx="64" cy="100" r="8" fill="#8C9677"/><circle cx="61.6" cy="97.6" r="2.4" fill="#EDE3CF" opacity=".7"/><circle cx="82" cy="78" r="5" fill="#B5683F"/><circle cx="80.5" cy="76.5" r="1.5" fill="#EDE3CF" opacity=".7"/><circle cx="46" cy="84" r="5" fill="#D9A25F"/><circle cx="44.5" cy="82.5" r="1.5" fill="#EDE3CF" opacity=".7"/><circle cx="120" cy="76" r="5" fill="#B5683F"/><circle cx="118.5" cy="74.5" r="1.5" fill="#EDE3CF" opacity=".7"/><circle cx="84" cy="110" r="6" fill="#D9A25F"/><circle cx="82.2" cy="108.2" r="1.8" fill="#EDE3CF" opacity=".7"/><circle cx="78" cy="48" r="4" fill="#8A4A2C"/><circle cx="76.8" cy="46.8" r="1.2" fill="#EDE3CF" opacity=".7"/><path d="M24 70 C30 50 48 36 70 30" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" opacity=".75"/></g></svg></div></div>
 <div>
+<p class="eyebrow">Sobre</p>
 <h2>Oi, eu sou a Bia.</h2>
 <p>Sou bióloga pela UFRN e pesquiso parasitoses intestinais desde 2022 no Laboratório de Parasitologia Humana e Veterinária, onde analiso dados de saúde com Python.</p>
 <p>Também dei aula de biologia, e é daí que vem o meu jeito de criar: explicar bem, deixar simples e fazer coisas que as pessoas gostam de usar.</p>
@@ -821,7 +843,7 @@ startIO.observe(document.getElementById('experimente'));
 @media(max-width:860px){.ct .wrap{grid-template-columns:minmax(0,1fr)}}
 .ct h2{font-size:clamp(44px,7vw,92px);line-height:.98}
 .ct p{color:#F4EDE0;font-size:19px;max-width:28em}
-form{background:rgba(237,227,207,.1);border-radius:24px;padding:28px;display:grid;gap:16px}
+form{background:rgba(42,34,29,.2);border-radius:24px;padding:28px;display:grid;gap:16px}
 label{display:grid;gap:6px;font-weight:600;font-size:15px}
 input,select,textarea{font:16px 'Figtree',sans-serif;padding:13px 16px;border-radius:14px;border:1.5px solid rgba(237,227,207,.35);background:rgba(42,34,29,.18);color:var(--cre);min-height:48px}
 textarea{min-height:110px;resize:vertical}
@@ -829,8 +851,20 @@ select option{color:#3A2E28}
 .ok{display:none;background:var(--cre);color:var(--mar);border-radius:18px;padding:20px}
 .ok.show{display:grid;gap:12px}
 .ok pre{white-space:pre-wrap;margin:0;font:15px/1.5 'Figtree';background:#E4D9C8;padding:14px;border-radius:12px}
-.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center;margin-top:80px;padding-top:24px;border-top:1px solid rgba(237,227,207,.25);font-size:15px;color:#F4EDE0}
-.foot .brand span{font-size:13px}
+.site-foot{background:var(--mar);color:#F4EDE0;padding:64px 0 28px;font-size:15px}
+.foot{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+@media(max-width:760px){.foot{grid-template-columns:minmax(0,1fr);gap:28px}.site-foot{padding-bottom:100px}}
+.foot p{margin:14px 0 0;max-width:24em;color:#D9CFBD}
+.fnav{display:grid;grid-template-columns:1fr 1fr;gap:4px 20px}
+.fnav a,.fch a,.fbase a{color:#F4EDE0;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.fnav a:hover,.fch a:hover,.fbase a:hover{color:var(--ocr)}
+.fch{display:grid;gap:2px}.fch b{font:700 16px Quicksand,sans-serif;color:var(--cre)}
+.fbase{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:40px;padding-top:20px;border-top:1px solid rgba(237,227,207,.16);font-size:14px;color:#D9CFBD}
+.chan{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.chan a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;color:var(--cre);text-decoration:none;font-weight:600;box-shadow:inset 0 0 0 1.5px rgba(237,227,207,.5)}
+.chan a:hover{background:rgba(237,227,207,.12)}
+.ok .acts2{display:flex;flex-wrap:wrap;gap:10px}
+.ok .b3{background:var(--sal);color:var(--cre)}
 .fab{display:none}
 @media(max-width:760px){.fab{display:flex;position:fixed;left:16px;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:15;justify-content:center;min-height:56px;box-shadow:0 14px 30px -14px rgba(42,34,29,.7);transform:translateY(160%);transition:transform .35s cubic-bezier(.2,.7,.2,1)}.fab.on{transform:none}.fab:not(.on){transition-timing-function:cubic-bezier(.4,0,1,1);transition-duration:.2s}}
 .ok.show{animation:okp .5s cubic-bezier(.34,1.56,.64,1) both}
@@ -838,18 +872,19 @@ select option{color:#3A2E28}
 .dot{position:fixed;width:10px;height:10px;border-radius:50%;pointer-events:none;z-index:50}
 </style>
 <section class="sec ct" id="contato"><div class="wrap">
-<div><h2>Vamos tirar a sua ideia do papel?</h2><p>Me conta o que você precisa. A primeira conversa é sem compromisso, e a mensagem fica pronta para você copiar e me enviar.</p></div>
+<div><p class="eyebrow">Contato</p><h2>Vamos tirar a sua ideia do papel?</h2><p>Me conta o que você precisa. A primeira conversa é sem compromisso, e a mensagem fica pronta para você me enviar.</p><div class="chan" id="chan"></div></div>
 <form id="fm" novalidate>
 <label for="fn">Seu nome<input id="fn" name="n" autocomplete="name" required></label>
 <label for="ft">O que você precisa<select id="ft" name="t"><option>Site para pequeno negócio</option><option>Site para ciência</option><option>Sistema ou app</option><option>Material didático</option><option>Outra coisa</option></select></label>
 <label for="fi">Conte um pouco da ideia<textarea id="fi" name="i" required></textarea></label>
 <button class="btn b1" type="submit">Preparar mensagem</button>
-<div class="ok" id="ok" role="status"><strong>Mensagem pronta.</strong><pre id="msg"></pre><button class="btn b1" type="button" id="cp">Copiar mensagem</button></div>
+<div class="ok" id="ok" role="status"><strong>Mensagem pronta.</strong><pre id="msg"></pre><div class="acts2" id="send"></div><button class="btn b1" type="button" id="cp">Copiar mensagem</button></div>
 </form>
 </div>
 <a class="btn b1 fab" id="fab" href="#contato" tabindex="-1" aria-hidden="true">Pedir orçamento</a>
-<div class="wrap"><div class="foot"><a class="brand" href="#inicio"><svg width="30" height="30" viewBox="0 0 200 200" aria-hidden="true"><path fill-rule="evenodd" d="M46 24 C53 17 68 15 76 21 C80 40 76 70 78 92 C88 80 108 74 126 78 C152 84 166 108 160 134 C154 162 128 177 100 172 C80 169 64 165 52 172 C44 176 40 168 42 156 C46 120 40 80 42 50 C42 38 42 30 46 24 Z M86 117 C93 104 112 101 124 110 C134 120 131 140 118 146 C104 152 88 146 84 134 C82 128 83 122 86 117 Z" fill="#EDE3CF"/><path d="M100 118 C106 114 115 116 117 123 C119 131 113 137 106 136 C99 135 95 130 96 124 C96 121 98 119 100 118 Z" fill="#EDE3CF"/><path d="M172 158 C178 155 186 158 187 165 C188 172 182 177 176 176 C169 175 166 170 167 165 C168 161 169 160 172 158 Z" fill="#EDE3CF"/></svg><span>bia posterli</span></a><span>Sites, sistemas e materiais didáticos · 2027</span></div></div>
 </section>
+</main>
+<footer class="site-foot" id="rodape"><div class="wrap"><div class="foot"><div class="fcol"><a class="brand" href="#inicio"><svg width="30" height="30" viewBox="0 0 200 200" aria-hidden="true"><path fill-rule="evenodd" d="M46 24 C53 17 68 15 76 21 C80 40 76 70 78 92 C88 80 108 74 126 78 C152 84 166 108 160 134 C154 162 128 177 100 172 C80 169 64 165 52 172 C44 176 40 168 42 156 C46 120 40 80 42 50 C42 38 42 30 46 24 Z M86 117 C93 104 112 101 124 110 C134 120 131 140 118 146 C104 152 88 146 84 134 C82 128 83 122 86 117 Z" fill="#EDE3CF"/><path d="M100 118 C106 114 115 116 117 123 C119 131 113 137 106 136 C99 135 95 130 96 124 C96 121 98 119 100 118 Z" fill="#EDE3CF"/><path d="M172 158 C178 155 186 158 187 165 C188 172 182 177 176 176 C169 175 166 170 167 165 C168 161 169 160 172 158 Z" fill="#EDE3CF"/></svg><span>bia posterli</span></a><p>Sites, sistemas e materiais didáticos com o cuidado de quem vem da ciência.</p></div><nav class="fnav" aria-label="Rodapé"><a href="#trabalhos">Trabalhos</a><a href="#experimente">Experimente</a><a href="#servicos">Serviços</a><a href="#duvidas">Dúvidas</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></nav><div class="fcol fch" id="fch"></div></div><div class="fbase"><span>© <span id="ano">2026</span> Bia Posterli</span><a href="#inicio">Voltar ao topo ↑</a></div></div></footer>
 
 <script>
 {
@@ -870,8 +905,8 @@ document.addEventListener('pointerdown',e=>{
   b.appendChild(s);s.addEventListener('animationend',()=>s.remove());
 });
 const fab=document.getElementById('fab'),seenS=new Set();
-const fio=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?seenS.add(e.target.id):seenS.delete(e.target.id));fab.classList.toggle('on',!['inicio','contato','experimente','simule'].some(k=>seenS.has(k)))});
-['inicio','contato','experimente','simule'].forEach(id=>fio.observe(document.getElementById(id)));
+const fio=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?seenS.add(e.target.id):seenS.delete(e.target.id));fab.classList.toggle('on',!['inicio','contato','experimente','simule','rodape'].some(k=>seenS.has(k)))});
+['inicio','contato','experimente','simule','rodape'].forEach(id=>fio.observe(document.getElementById(id)));
 const cells=[...document.querySelectorAll('.cell')];
 cells.forEach((c,i)=>c.style.animationDelay=(0.25+i*0.12)+'s');
 const hero=document.getElementById('inicio');
@@ -939,7 +974,7 @@ const S=[
  {t:"Materiais didáticos",p:"Sob consulta",ic:"<svg viewBox=\"0 0 160 160\" width=\"100%\" height=\"100%\" aria-hidden=\"true\"><defs><filter id=\"corte7\" x=\"-6%\" y=\"-6%\" width=\"112%\" height=\"112%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\"0.04\" numOctaves=\"2\" seed=\"1\" result=\"t\"/><feDisplacementMap in=\"SourceGraphic\" in2=\"t\" scale=\"2.8\" xChannelSelector=\"R\" yChannelSelector=\"G\"/></filter></defs><g filter=\"url(#corte7)\"><path d=\"M80 52 C64 40 40 36 20 42 V122 C40 116 64 118 80 130 C96 118 120 116 140 122 V42 C120 36 96 40 80 52 Z\" fill=\"#3A2E28\"/><path d=\"M80 50 C64 38 42 34 26 38 V114 C44 110 64 113 80 124 Z\" fill=\"#EDE3CF\"/><path d=\"M80 50 C96 38 118 34 134 38 V114 C116 110 96 113 80 124 Z\" fill=\"#F7F1E6\"/><rect x=\"118\" y=\"36\" width=\"9\" height=\"30\" fill=\"#B5683F\"/><path d=\"M118 66 L122.5 60 L127 66 Z\" fill=\"#F7F1E6\"/><path d=\"M36 52 C48 49 60 52 70 58\" fill=\"none\" stroke=\"#D3C4AE\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M36 64 C48 61 60 64 70 70\" fill=\"none\" stroke=\"#D3C4AE\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M36 76 C48 73 60 76 70 82\" fill=\"none\" stroke=\"#D3C4AE\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M36 88 C48 85 60 88 70 94\" fill=\"none\" stroke=\"#D3C4AE\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M90 104 C88 84 98 66 118 62 C122 84 110 100 90 104 Z\" fill=\"#8C9677\"/><path d=\"M92 102 C98 88 106 76 114 68\" fill=\"none\" stroke=\"#46503B\" stroke-width=\"2.5\" stroke-linecap=\"round\"/></g></svg>",d:"Aulas que viram experiência, para escolas e para a graduação.",l:["Sites interativos","Simuladores","Jogos","Laboratórios virtuais"]}
 ];
 const acc=document.getElementById('acc');
-acc.innerHTML=S.map((s,i)=>`<div class="it"><button aria-expanded="false" aria-controls="b${i}" id="h${i}"><span class="ic">${s.ic}</span><h3>${s.t}</h3><span class="pr">${s.p}</span><span class="pl" aria-hidden="true">+</span></button><div class="bd" id="b${i}" role="region" aria-labelledby="h${i}"><div><p>${s.d}</p><ul>${s.l.map(x=>`<li>${x}</li>`).join('')}</ul></div></div></div>`).join('');
+acc.innerHTML=S.map((s,i)=>`<div class="it"><button aria-expanded="false" aria-controls="b${i}" id="h${i}"><span class="ic">${s.ic}</span><h3>${s.t}</h3><span class="pl" aria-hidden="true">+</span></button><div class="bd" id="b${i}" role="region" aria-labelledby="h${i}"><div><p>${s.d}</p><ul>${s.l.map(x=>`<li>${x}</li>`).join('')}</ul></div></div></div>`).join('');
 acc.querySelectorAll('.it>button').forEach(b=>b.addEventListener('click',()=>{
   const it=b.parentElement,o=it.hasAttribute('data-o');
   it.toggleAttribute('data-o',!o);b.setAttribute('aria-expanded',!o);
@@ -951,6 +986,14 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){steps.
 io.observe(steps);
 
 const fm=document.getElementById('fm'),ok=document.getElementById('ok'),msg=document.getElementById('msg');
+/* CONTATO: preencha para ativar os botões. WhatsApp só com números, com DDI e DDD (ex.: 5511900000000). */
+const CONTATO={email:'',whatsapp:'5511985326214',linkedin:''};
+document.getElementById('ano').textContent=new Date().getFullYear();
+const waL=t=>`https://wa.me/${CONTATO.whatsapp}${t?`?text=${encodeURIComponent(t)}`:''}`;
+const mlL=t=>`mailto:${CONTATO.email}?subject=${encodeURIComponent('Orçamento pelo portfólio')}${t?`&body=${encodeURIComponent(t)}`:''}`;
+const chs=[CONTATO.whatsapp&&`<a href="${waL('')}" target="_blank" rel="noopener">WhatsApp</a>`,CONTATO.email&&`<a href="${mlL('')}">${CONTATO.email}</a>`,CONTATO.linkedin&&`<a href="${CONTATO.linkedin}" target="_blank" rel="noopener">LinkedIn</a>`].filter(Boolean);
+document.getElementById('chan').innerHTML=chs.join('');
+document.getElementById('fch').innerHTML=chs.length?'<b>Fale comigo</b>'+chs.join(''):'<b>Fale comigo</b><a href="#contato">Pedir orçamento</a>';
 
 const WHO={
  negocio:{l:"Meu negócio",e:"loja, lanchonete, salão, serviço",t:"Site para o seu negócio",b:["Página bonita e rápida no celular","Botão para falar com você pelo WhatsApp"],r:["marfir","merina"],c:"Site para pequeno negócio"},
@@ -1008,6 +1051,9 @@ fm.addEventListener('submit',e=>{
   const n=fm.n.value.trim(),i=fm.i.value.trim();
   if(!n||!i){(n?fm.i:fm.n).focus();return}
   msg.textContent=`Oi, Bia! Aqui é ${n}.\nPreciso de: ${fm.t.value}.\n\n${i}`;
+  const t=msg.textContent;
+  document.getElementById('send').innerHTML=[CONTATO.whatsapp&&`<a class="btn b1" href="${waL(t)}" target="_blank" rel="noopener">Enviar pelo WhatsApp</a>`,CONTATO.email&&`<a class="btn b3" href="${mlL(t)}">Enviar por e-mail</a>`].filter(Boolean).join('');
+  if(CONTATO.whatsapp)document.getElementById('cp').className='btn b3';
   ok.classList.add('show');
 });
 const burst=el=>{if(still)return;const r=el.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2,C=['#D9A25F','#B5683F','#8C9677','#EDE3CF'];
