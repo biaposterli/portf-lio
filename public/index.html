@@ -326,6 +326,22 @@ dialog.fade{transition:opacity .2s}
 .xroom{display:flex;flex-wrap:wrap;gap:20px;align-items:center}.xroom svg{border-radius:10px;display:block}
 .xcode{font:700 22px 'Quicksand',sans-serif;letter-spacing:.08em;background:var(--band);padding:2px 10px;border-radius:8px}
 .xpr svg{background:none}
+.xadm{background:var(--card);border-radius:14px;overflow:hidden;border:1.5px solid var(--line)}
+.xadmh{background:#2F4A55;color:#F3EEE4;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;font:700 15px 'Quicksand',sans-serif}
+.xm2{font:500 13px 'Figtree',sans-serif;opacity:.8}
+.xadm .xtb{padding:12px 12px 0}
+.xadmb{padding:12px;display:grid;gap:8px}
+.xitem{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 12px;border-radius:12px;background:var(--bg);transition:opacity .2s}
+.xitem.off .xit{opacity:.55}
+.xit{display:grid;gap:2px;font-size:14px}.xit b{font-weight:600;line-height:1.25}.xit span{color:var(--soft);font-size:13px}
+@media(max-width:520px){.xitem{grid-template-columns:minmax(0,1fr) auto}.xitem .xswt{grid-column:1/-1}}
+.xswt{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:4px 12px 4px 4px;border-radius:999px;background:light-dark(#E3E0D8,#3A3430);color:var(--soft);font:600 13px 'Figtree',sans-serif;transition:background .25s,color .25s}
+.xswt .xknob{width:32px;height:32px;border-radius:50%;background:#fff;color:#8A847C;display:grid;place-items:center;box-shadow:0 1px 3px rgba(0,0,0,.18);transition:transform .3s cubic-bezier(.34,1.56,.64,1),color .25s}
+.xswt .xknob svg{width:18px;height:18px}
+.xswt[aria-checked=true]{background:#336E52;color:#fff}.xswt[aria-checked=true] .xknob{color:#336E52}
+.xswt:active .xknob{transform:scale(.88)}
+.xswt:focus-visible{outline:3px solid var(--ocr);outline-offset:2px}
+.xfrm{display:grid;gap:10px;padding:14px;border-radius:12px;border:1.5px dashed var(--salc);background:var(--card)}
 </style>
 <section class="sec exp" id="experimente"><div class="wrap">
 <div class="head"><h2>Experimente</h2><p>Sistemas de exemplo para você usar como se fossem seus. São versões curtas do que eu já fiz, com dados fictícios.</p></div>
@@ -483,40 +499,44 @@ function loja(el){
 function painel(el){
   const st={nome:'Rede Exemplo de Pesquisa',ch:'Ciência que chega a todo mundo.',
     news:[{p:true,t:'Inscrições abertas para o curso de verão',d:'2027-01-20',r:'Vagas para estudantes de graduação.'},{p:true,t:'Novo boletim com dados de 2026',d:'2027-01-08',r:'Resultados das coletas em quatro cidades.'},{p:false,t:'Chamada para o próximo boletim',d:'2027-01-25',r:'Envie sugestões de pauta até o fim do mês.'},{p:true,t:'Equipe recebe prêmio de extensão',d:'2026-12-10',r:'Reconhecimento pelo trabalho nas escolas.'}],
-    ag:[{p:true,t:'Reunião aberta da rede',d:'2027-02-03',l:'Online'},{p:true,t:'Oficina para professores',d:'2027-02-18',l:'Natal-RN'},{p:false,t:'Webinar de março',d:'2027-03-10',l:'A confirmar'}]};
-  let tab='news',saved='';
-  el.innerHTML=`<div class="xed"><div class="xcol"><div><p class="xh">A planilha</p><p class="xm">Mude qualquer célula. Na coluna <b>publicar</b>, a caixa marcada coloca a linha no ar e a desmarcada tira do site, sem apagar nada.</p></div>
-  <div class="xsheet"><div class="xrow xtb"></div><div class="xtw xgrid"></div><div class="xrow xadd"></div></div>
-  <div class="xrow xleg2"><span><input type="checkbox" class="xsk" checked disabled aria-hidden="true"> no ar</span><span><input type="checkbox" class="xsk" disabled aria-hidden="true"> fora do ar</span></div>
+    ag:[{p:true,t:'Reunião aberta da rede',d:'2027-02-03',r:'Online'},{p:true,t:'Oficina para professores',d:'2027-02-18',r:'Natal-RN'},{p:false,t:'Webinar de março',d:'2027-03-10',r:'A confirmar'}]};
+  let tab='news',ed=null,msg='';
+  const EYE='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3" fill="currentColor"/></svg>';
+  const EYEOFF='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.1A10 10 0 0 1 12 5c6.4 0 10 7 10 7a17 17 0 0 1-3.2 4.1M6.6 6.6C3.8 8.3 2 12 2 12s3.6 7 10 7a9.8 9.8 0 0 0 4.4-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+  el.innerHTML=`<div class="xed"><div class="xcol"><div><p class="xh">O painel</p><p class="xm">A equipe atualiza o site por aqui, sem programar. A chave de cada item coloca no ar ou tira do site, sem apagar nada.</p></div>
+  <div class="xadm"><div class="xadmh"><span>Painel de conteúdo</span><span class="xm2">Rede Exemplo</span></div><div class="xrow xtb"></div><div class="xadmb"></div></div>
   <p class="xm xsv" aria-live="polite"></p></div>
   <div class="xcol"><p class="xlab" style="margin:0">O site</p><div class="xsite"></div></div></div>`;
   const q=s=>el.querySelector(s);
-  const tabs=()=>{q('.xtb').innerHTML=[['site','Site'],['news','Notícias'],['ag','Agenda']].map(([k,l])=>`<button class="xb s" type="button" data-t="${k}" aria-pressed="${k===tab}">${l}</button>`).join('')};
-  const inp=(k,j,f,v,type='text')=>`<input type="${type}" data-k="${k}" data-j="${j}" data-f="${f}" value="${esc(v)}" aria-label="${f}">`;
-  const pub=(k,j,v)=>`<td class="c"><input type="checkbox" class="xsk" data-k="${k}" data-j="${j}" data-f="p"${v?' checked':''} aria-label="Publicar"></td>`;
-  const rm=j=>`<td class="c"><button class="rm" type="button" data-rm="${j}" aria-label="Apagar linha">×</button></td>`;
-  const grid=()=>{let h='';
-    if(tab==='site')h=`<table class="xtbl"><tr><th style="width:150px">campo</th><th>valor</th></tr><tr><td style="padding:6px 8px">nome do site</td><td>${inp('site',0,'nome',st.nome)}</td></tr><tr><td style="padding:6px 8px">frase principal</td><td>${inp('site',0,'ch',st.ch)}</td></tr></table>`;
-    if(tab==='news')h=`<table class="xtbl"><tr><th class="c">publicar</th><th>título</th><th style="width:140px">data</th><th>resumo</th><th class="c"></th></tr>${st.news.map((n,j)=>`<tr class="${n.p?'':'off'}">${pub('news',j,n.p)}<td>${inp('news',j,'t',n.t)}</td><td>${inp('news',j,'d',n.d,'date')}</td><td>${inp('news',j,'r',n.r)}</td>${rm(j)}</tr>`).join('')}</table>`;
-    if(tab==='ag')h=`<table class="xtbl"><tr><th class="c">publicar</th><th>evento</th><th style="width:140px">data</th><th>local</th><th class="c"></th></tr>${st.ag.map((n,j)=>`<tr class="${n.p?'':'off'}">${pub('ag',j,n.p)}<td>${inp('ag',j,'t',n.t)}</td><td>${inp('ag',j,'d',n.d,'date')}</td><td>${inp('ag',j,'l',n.l)}</td>${rm(j)}</tr>`).join('')}</table>`;
-    q('.xgrid').innerHTML=h;q('.xadd').innerHTML=tab==='site'?'':`<button class="xb s" type="button" data-new="1">+ ${tab==='news'?'Nova notícia':'Novo evento'}</button>`};
+  const tabs=()=>{q('.xtb').innerHTML=[['news','Notícias'],['ag','Agenda'],['site','Dados do site']].map(([k,l])=>`<button class="xb s" type="button" data-t="${k}" aria-pressed="${k===tab}">${l}</button>`).join('')};
+  const sw=(k,j,on,t)=>`<button class="xswt" type="button" role="switch" aria-checked="${on}" data-sw="${k}" data-j="${j}" aria-label="${on?'Tirar do ar':'Colocar no ar'}: ${esc(t)}"><span class="xknob">${on?EYE:EYEOFF}</span><span class="xswl">${on?'Ativo':'Desativado'}</span></button>`;
+  const form=()=>{const k=tab,isNew=ed.j<0,o=isNew?{t:'',d:new Date().toISOString().slice(0,10),r:'',p:false}:st[k][ed.j];
+    return`<div class="xfrm xin"><p class="xlab" style="margin:0">${isNew?(k==='news'?'Nova notícia':'Novo evento'):'Editar'}</p>
+    <label>${k==='news'?'Título':'Evento'}<input class="xf-t" value="${esc(o.t)}" placeholder="${k==='news'?'Título da notícia':'Nome do evento'}"></label>
+    <label>Data<input type="date" class="xf-d" value="${o.d}"></label>
+    <label>${k==='news'?'Resumo':'Local'}<input class="xf-r" value="${esc(o.r)}"></label>
+    <label class="xck"><input type="checkbox" class="xf-p"${o.p?' checked':''}>Ativo (aparece no site)</label>
+    <div class="xrow"><button class="xb p s" type="button" data-save="1">Salvar</button><button class="xb s" type="button" data-cancel="1">Cancelar</button></div></div>`};
+  const list=()=>{let h='';
+    if(tab==='site')h=`<div class="xfrm"><label>Nome do site<input class="xs-n" value="${esc(st.nome)}"></label><label>Frase principal<input class="xs-c" value="${esc(st.ch)}"></label><div class="xrow"><button class="xb p s" type="button" data-ssave="1">Salvar</button></div></div>`;
+    else{h=st[tab].map((n,j)=>`<div class="xitem${n.p?'':' off'}">${sw(tab,j,n.p,n.t)}<div class="xit"><b>${esc(n.t)||'Sem título'}</b><span>${fdate(n.d)} · ${esc(n.r)}</span></div><button class="xb s" type="button" data-ed="${j}">Editar</button></div>${ed&&ed.j===j?form():''}`).join('')+(ed&&ed.j<0?form():'')+(ed?'':`<button class="xb s" type="button" data-new="1" style="justify-self:start">+ ${tab==='news'?'Nova notícia':'Novo evento'}</button>`)}
+    q('.xadmb').innerHTML=h;const f=q('.xf-t');if(f&&ed&&ed.focus){f.focus();ed.focus=false}};
   const site=key=>{const news=st.news.map((n,j)=>({...n,j})).filter(n=>n.p).sort((a,b)=>b.d.localeCompare(a.d)),ag=st.ag.map((n,j)=>({...n,j})).filter(n=>n.p).sort((a,b)=>a.d.localeCompare(b.d));
     q('.xsite').innerHTML=`<header data-key="site-nome"><span>${esc(st.nome)}</span><span style="font-weight:500">Início · Notícias · Agenda</span></header>
     <div class="xhero" data-key="site-ch"><h4>${esc(st.ch)}</h4></div>
     <section><h5>Notícias</h5><div class="xnews">${news.map((n,i)=>`<article class="xnw${i===0?' big':''}" data-key="news-${n.j}"><span>${fdate(n.d)}</span><b>${esc(n.t)}</b><span>${esc(n.r)}</span></article>`).join('')||'<p class="xm">Nenhuma notícia no ar.</p>'}</div></section>
-    <section><h5>Agenda</h5>${ag.map(a=>`<div class="xag" data-key="ag-${a.j}"><time>${fdate(a.d).slice(0,5)}</time><span><b>${esc(a.t)}</b><br>${esc(a.l)}</span></div>`).join('')||'<p class="xm">Nenhum evento no ar.</p>'}</section>`;
-    if(key)flash(q(`[data-key="${key}"]`));q('.xsv').textContent=saved};
-  const touched=msg=>{saved=(msg||'Salvo na planilha.')+` O site foi atualizado às ${hm()}.`};
-  el.addEventListener('input',e=>{const t=e.target;if(!t.dataset.k||t.disabled)return;const v=t.type==='checkbox'?t.checked:t.value;
-    if(t.dataset.k==='site'){st[t.dataset.f]=v;touched();site('site-'+t.dataset.f);return}
-    const row=st[t.dataset.k][+t.dataset.j];row[t.dataset.f]=v;
-    if(t.dataset.f==='p'){t.closest('tr').classList.toggle('off',!v);touched(v?`"${row.t}" entrou no ar.`:`"${row.t}" saiu do ar.`)}else touched();
-    site(t.dataset.k+'-'+t.dataset.j)});
+    <section><h5>Agenda</h5>${ag.map(a=>`<div class="xag" data-key="ag-${a.j}"><time>${fdate(a.d).slice(0,5)}</time><span><b>${esc(a.t)}</b><br>${esc(a.r)}</span></div>`).join('')||'<p class="xm">Nenhum evento no ar.</p>'}</section>`;
+    if(key)flash(q(`[data-key="${key}"]`));q('.xsv').textContent=msg};
+  const done=(m,key)=>{msg=`${m} O site foi atualizado às ${hm()}.`;list();site(key)};
   el.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;
-    if(t.dataset.t){tab=t.dataset.t;tabs();grid()}
-    if(t.dataset.rm){st[tab].splice(+t.dataset.rm,1);touched();grid();site()}
-    if(t.dataset.new){const d=new Date().toISOString().slice(0,10);st[tab].push(tab==='news'?{p:false,t:'Nova notícia',d,r:'Escreva o resumo e marque publicar.'}:{p:false,t:'Novo evento',d,l:'Local'});touched('Linha criada, ainda fora do ar.');grid();site();const ins=el.querySelectorAll('.xgrid tr:last-child input[type=text]');ins[0]?.focus();ins[0]?.select()}});
-  tabs();grid();site();
+    if(t.dataset.t){tab=t.dataset.t;ed=null;tabs();list();return}
+    if(t.dataset.sw){const o=st[t.dataset.sw][+t.dataset.j];o.p=!o.p;done(o.p?`"${o.t}" está no ar.`:`"${o.t}" saiu do ar.`,t.dataset.sw+'-'+t.dataset.j);el.querySelector(`[data-sw="${t.dataset.sw}"][data-j="${t.dataset.j}"]`)?.focus();return}
+    if(t.dataset.ed){ed={j:+t.dataset.ed,focus:true};list();return}
+    if(t.dataset.new){ed={j:-1,focus:true};list();return}
+    if(t.dataset.cancel){ed=null;list();return}
+    if(t.dataset.save){const o={t:q('.xf-t').value.trim()||'Sem título',d:q('.xf-d').value,r:q('.xf-r').value.trim(),p:q('.xf-p').checked};let j=ed.j;if(j<0){st[tab].push(o);j=st[tab].length-1}else st[tab][j]=o;ed=null;done(o.p?'Salvo e no ar.':'Salvo, ainda desativado.',tab+'-'+j);return}
+    if(t.dataset.ssave){st.nome=q('.xs-n').value;st.ch=q('.xs-c').value;done('Dados do site salvos.','site-ch')}});
+  tabs();list();site();
 }
 
 const FOOD={"cafe": "<path d=\"M23 18q-3-4 0-8M31 18q-3-4 0-8M39 18q-3-4 0-8\" stroke=\"#9AA4AE\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M12 25h34v12a17 17 0 0 1-34 0z\" fill=\"#C8402E\"/><path d=\"M46 29h3a6.5 6.5 0 0 1 0 13h-5\" stroke=\"#C8402E\" stroke-width=\"4\" fill=\"none\"/><ellipse cx=\"29\" cy=\"25\" rx=\"17\" ry=\"3.5\" fill=\"#5B3420\"/><path d=\"M8 57h42\" stroke=\"#8C949B\" stroke-width=\"4.5\" stroke-linecap=\"round\"/>", "pao": "<path d=\"M9 41h46a5 5 0 0 1-5 8H14a5 5 0 0 1-5-8z\" fill=\"#C98B3E\"/><ellipse cx=\"32\" cy=\"39\" rx=\"23\" ry=\"5.5\" fill=\"#FFF6E0\"/><circle cx=\"35\" cy=\"38\" r=\"5\" fill=\"#F7B500\"/><path d=\"M9 33a23 17 0 0 1 46 0z\" fill=\"#E0A458\"/><g fill=\"#F7E3B5\"><ellipse cx=\"24\" cy=\"24\" rx=\"2.2\" ry=\"1.1\"/><ellipse cx=\"33\" cy=\"21\" rx=\"2.2\" ry=\"1.1\"/><ellipse cx=\"42\" cy=\"25\" rx=\"2.2\" ry=\"1.1\"/></g>", "coxinha": "<path d=\"M32 7c-4 6-17 22-17 34a17 17 0 0 0 34 0C49 29 36 13 32 7z\" fill=\"#D98A2B\"/><path d=\"M31 10c-3 5-9 14-12 22\" stroke=\"#F4BE6A\" stroke-width=\"3.5\" fill=\"none\" stroke-linecap=\"round\"/><g fill=\"#A9561A\"><circle cx=\"26\" cy=\"41\" r=\"1.8\"/><circle cx=\"37\" cy=\"47\" r=\"1.8\"/><circle cx=\"39\" cy=\"36\" r=\"1.5\"/><circle cx=\"29\" cy=\"51\" r=\"1.5\"/><circle cx=\"33\" cy=\"30\" r=\"1.4\"/></g>", "bolo": "<path d=\"M9 54V35l44-15v34z\" fill=\"#F0C987\"/><path d=\"M9 45l44-12\" stroke=\"#8B4A2B\" stroke-width=\"4.5\"/><path d=\"M9 35l44-15v-5L9 30z\" fill=\"#7B3F1F\"/><circle cx=\"45\" cy=\"11\" r=\"4.5\" fill=\"#D32F2F\"/><path d=\"M45 7q2-4 5-4\" stroke=\"#2E8B57\" stroke-width=\"2\" fill=\"none\"/>", "suco": "<path d=\"M37 4l-5 26\" stroke=\"#2E8B57\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><path d=\"M17 14h30l-4 44H21z\" fill=\"#E6F0F4\"/><path d=\"M18.6 26h26.8l-3 32H21.6z\" fill=\"#F39A1E\"/><circle cx=\"47\" cy=\"15\" r=\"8\" fill=\"#F7B733\"/><circle cx=\"47\" cy=\"15\" r=\"5\" fill=\"#FCD877\"/><path d=\"M47 10v10M42 15h10\" stroke=\"#F7B733\" stroke-width=\"1.5\"/>", "refri": "<rect x=\"19\" y=\"8\" width=\"26\" height=\"48\" rx=\"6\" fill=\"#C62828\"/><rect x=\"19\" y=\"8\" width=\"26\" height=\"6\" rx=\"3\" fill=\"#B0B6BC\"/><rect x=\"19\" y=\"50\" width=\"26\" height=\"6\" rx=\"3\" fill=\"#B0B6BC\"/><path d=\"M24 30q8 7 16-2\" stroke=\"#FFFFFF\" stroke-width=\"3.5\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"23\" y=\"18\" width=\"4\" height=\"26\" rx=\"2\" fill=\"#E25B5B\"/>", "misto": "<path d=\"M8 52L32 10l24 42z\" fill=\"#C98B3E\"/><path d=\"M13 49L32 16l19 33z\" fill=\"#F7E3B5\"/><path d=\"M17 44h30\" stroke=\"#F09A92\" stroke-width=\"5\"/><path d=\"M19 38.5h26\" stroke=\"#F2C230\" stroke-width=\"3.5\"/><g stroke=\"#A26A2A\" stroke-width=\"2.5\" stroke-linecap=\"round\"><path d=\"M28 28l8 0\"/><path d=\"M25 33l14 0\" opacity=\".5\"/></g>", "tapioca": "<path d=\"M14 43q4-6 8 0q4-6 8 0q4-6 8 0q4-6 8 0q4-6 8 0z\" fill=\"#E0503A\"/><path d=\"M14 43q3-3 6-1q4-5 9-1q5-4 9 0\" fill=\"#FFD25E\"/><path d=\"M7 44a25 24 0 0 1 50 0z\" fill=\"#FBF6EA\" stroke=\"#D9CCAD\" stroke-width=\"2.5\"/><g fill=\"#E3D8BD\"><circle cx=\"22\" cy=\"32\" r=\"1.4\"/><circle cx=\"34\" cy=\"27\" r=\"1.4\"/><circle cx=\"42\" cy=\"35\" r=\"1.4\"/><circle cx=\"29\" cy=\"37\" r=\"1.2\"/></g><path d=\"M5 47h54\" stroke=\"#8C949B\" stroke-width=\"4\" stroke-linecap=\"round\"/>"};
@@ -644,7 +664,7 @@ function aula(el){
 const D=[
  {t:'Microscópio virtual',s:'Células, fungos e parasitos',u:'microscopio',real:'entero',run:micro,note:'Como no Microcosmo e no Enteroparasitos em Foco: seis lâminas, de cebola a sangue humano, com objetivas, foco, luz e escala.'},
  {t:'Loja com pedido',s:'Vitrine e sacola',u:'loja',real:'marfir',run:loja,note:'Como na Loja Marfir e na Meriná: a cliente monta a sacola e o pedido chega pronto no WhatsApp.'},
- {t:'Site que se atualiza',s:'Planilha vira site',u:'painel',real:'rebrapi',run:painel,note:'Como no site da Rebrapi: a equipe escreve notícias e agenda numa planilha e marca publicar para colocar no ar, sem mexer em código.'},
+ {t:'Site que se atualiza',s:'Painel de conteúdo',u:'painel',real:'rebrapi',run:painel,note:'Como no site da Rebrapi: a equipe usa um painel feito no Apps Script para escrever notícias e agenda e ligar ou desligar cada item, sem mexer em código.'},
  {t:'Caixa de lanchonete',s:'Vendas e resumo do dia',u:'caixa',real:'lanchonete',run:caixa,note:'Do Caixa da Lanchonete: botões grandes, troco calculado e o resumo do dia num toque.'},
  {t:'Painel de dados',s:'Para negócio ou ciência',u:'dados',real:'piraja',run:dados,note:'Inspirado no Pirajá: qualquer planilha vira gráficos. Para um negócio, vendas por dia e produto; para a ciência, proporções com intervalo de confiança.'},
  {t:'Sala de aula',s:'Do código da turma ao painel',u:'turma',real:'bio',run:aula,note:'Como no Biologia em Investigação: o professor cria a sala, os alunos entram com um código e as fichas chegam ao painel de avaliação.'}];
